@@ -1,0 +1,77 @@
+{
+  "assistant_name": "Джарвис",
+  "wake_words": [
+    "джарвис",
+    "джарвиз",
+    "жарвис",
+    "зарвис",
+    "джарви",
+    "зарви",
+    "жарви",
+    "jarvis",
+    "jarvice",
+    "jarvi",
+    "jarviz"
+  ],
+  "wake_phrases": [
+    "джар вис",
+    "зар вис",
+    "жар вис"
+  ],
+  "language": "ru",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "agent": "",
+  "session_title": "Джарвис — голосовой ассистент",
+  "workdir": ".",
+  "auto_approve": true,
+  "listen_mode": "wake",
+  "panel_close_action": "ask",
+  "followup_timeout_sec": 8,
+  "conversation_followup_sec": 0,
+  "addressee_filter": true,
+  "theme": "system",
+  "greet_on_start": false,
+  "beep": true,
+  "tts_enabled": true,
+  "tts_engine": "piper",
+  "voice": "ru-RU-SvetlanaNeural",
+  "piper_model": "%USERPROFILE%/.local/share/piper-voices/ru_RU-irina-medium.onnx",
+  "piper_length_scale": 1.0,
+  "tts_rate": "+5%",
+  "tts_volume": "+0%",
+  "tts_timeout_sec": 5,
+  "max_speech_chars": 900,
+  "sapi_voice": "Microsoft Irina Desktop",
+  "sapi_rate": 0,
+  "whisper": {
+    "exe": "C:/Tools/whisper/cuda/Release/whisper-cli.exe",
+    "model": "%USERPROFILE%/.local/share/whisper-cpp/ggml-large-v3-q5_0.bin",
+    "prompt": "Джарвис.",
+    "threads": 8,
+    "timeout_sec": 60
+  },
+  "opencode": {
+    "exe": "",
+    "timeout_sec": 180
+  },
+  "audio": {
+    "input_device": null,
+    "normalize_utterance": true,
+    "max_gain": 16.0,
+    "save_utterances": false
+  },
+  "vad": {
+    "start_frames": 4,
+    "end_silence_ms": 1100,
+    "min_speech_ms": 180,
+    "min_total_speech_ms": 300,
+    "max_utterance_sec": 20,
+    "pre_roll_ms": 1500,
+    "margin_db": 5,
+    "min_threshold_db": -68,
+    "webrtc_aggressiveness": 1,
+    "webrtc_gain": 4.0,
+    "webrtc_min_db": -72.0,
+    "calibration_sec": 1.0
+  }
+}
