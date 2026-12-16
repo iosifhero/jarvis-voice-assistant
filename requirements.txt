@@ -1,0 +1,7 @@
+numpy>=2.0
+sounddevice>=0.5
+edge-tts>=7.0
+piper-tts>=1.9
+webrtcvad-wheels>=2.0
+pystray>=0.19
+pillow>=11
