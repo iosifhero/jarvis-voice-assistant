@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+config.json
+commands.json
+state.json
+asya.pid
+logs/
+*.wav
+*.mp3
+.venv/
+venv/
+dist/
+build/
+*.spec
