@@ -13,6 +13,8 @@
 `%LOCALAPPDATA%\Programs\Jarvis`, создаёт ярлыки и уже содержит Python,
 библиотеки, Piper и `whisper.cpp` (CUDA) с моделью `large-v3-q5_0`.
 
+Для владельцев AMD-видеокарт в релизе также лежит **`JarvisSetup-AMD.exe`** (Vulkan-сборка `whisper.cpp`).
+
 ## Возможности
 
 - Распознавание речи локально (`whisper.cpp`, CUDA) и озвучка локальным голосом
